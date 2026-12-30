@@ -1,7 +1,9 @@
 def find_second_largest(number):
+
     largest = max(number)
     number.remove(largest)
     second = max(number)
+    
     return second
 
 number = [1,23,3,4,56,4]
